@@ -1,0 +1,25 @@
+#include<iostream>
+using namespace std;
+int areaofRect(int a, int b)
+{
+   int area = a * b;
+   return area;
+}
+
+int perimeterofRect(int a, int b)
+{
+   int perimeter = 2*(a + b);
+   return perimeter;
+}
+
+int main()
+{
+  int a = 10;
+  int b = 15;
+  cout << "Area = " << 
+           areaofRect(a, b) << 
+           endl;
+  cout << "Perimeter = " << 
+           perimeterofRect(a, b);
+  return 0;
+}
